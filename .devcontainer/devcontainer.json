@@ -39,7 +39,15 @@
             "extensions": [
                 "ms-vscode.cpptools",
                 "ms-vscode.makefile-tools"
-            ]
+            ],
+            "settings": {
+                "C_Cpp.default.compilerPath":
+                    "/opt/wonderful/toolchain/gcc-arm-none-eabi/bin/arm-none-eabi-gcc",
+                "C_Cpp.default.includePath": [
+                    "${workspaceFolder}/**",
+                    "/opt/wonderful/thirdparty/blocksds/core/libs/*/include"
+                ]
+            }
         }
     },
     "postCreateCommand": "echo 'BlocksDS devcontainer ready!'",
