@@ -48,10 +48,13 @@ melonDS your-rom.nds
 
 The window will appear on the VNC session.
 
+### Working with Git
+
+You can take two approaches that I can think of. One is to fork this devcontainer and use that as the starting point for your project. Another option is to clone this repo privately and treat it more like a workspace: your projects get stay in their own repos and you use Git submodules to add them to your devcontainer workspace/repo.
+
 ## Ports
 
 - `5901`: VNC Server
 - `6080`: noVNC Web Client  
 - `3333`: melonDS GDB ARM9
 - `3334`: melonDS GDB ARM7
-- `8000`: PulseAudio streaming
